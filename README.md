@@ -12,7 +12,7 @@ scalable, and secure cloud infrastructure.
 - **Containers:** Docker, Kubernetes
 - **Security:** Trivy, SonarQube
 - **Monitoring:** Prometheus, Grafana, ELK Stack
-- **Languages:** Golang, Python, bash
+- **Languages:**  Python, bash
 
 ## 📌 Featured Projects
 - 🔹 [django-eks-cicd-terraform](https://github.com/aliahmed252/django-eks-cicd-terraform.git)
